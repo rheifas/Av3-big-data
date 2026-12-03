@@ -1,0 +1,9 @@
+decisao,linhas,justificativa
+Duplicatas completas removidas,5268,Linhas idênticas em todas as colunas
+Linhas de cancelamento (prefixo C),9251,Separadas das vendas
+Quantidade <= 0 (sem prefixo C),1336,Excluídas: ajustes/perdas
+Preço unitário <= 0 (sem prefixo C),2512,Excluídas: itens sem valor comercial
+CustomerID ausente nas vendas,132186,Mantidas (não afeta o faturamento)
+Description ausente nas vendas,0,Mantidas
+"Linhas que não são produto (taxas, frete)",2374,Fora apenas da análise de produtos
+Vendas válidas finais,524878,"Base das análises de H1, H2 e H3"

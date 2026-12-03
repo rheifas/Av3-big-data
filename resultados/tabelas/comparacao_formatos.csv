@@ -1,0 +1,3 @@
+Formato,Tamanho (MiB),Tempo médio de leitura (s),Registros,Variáveis
+CSV,43.73686218261719,1.905987005666854,541909,8
+Parquet,3.391429901123047,0.6843578853337627,541909,8

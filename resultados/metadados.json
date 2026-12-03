@@ -1,0 +1,27 @@
+{
+    "projeto": "Análise de Negócios com Big Data",
+    "dataset": "Online Retail",
+    "dataset_id": 352,
+    "fonte": "https://archive.ics.uci.edu/dataset/352/online+retail",
+    "data_execucao": "03/12/2026",
+    "ambiente": "Google Colab",
+    "python": "3.13.18",
+    "bibliotecas": {
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "matplotlib": "3.10.0",
+        "seaborn": "0.13.2",
+        "scipy": "1.16.3",
+        "pyarrow": "23.0.1",
+        "ucimlrepo": "0.0.7"
+    },
+    "registros_originais": 541909,
+    "variaveis_originais": 8,
+    "registros_limpos": 536641,
+    "vendas_validas": 524878,
+    "linhas_cancelamento": 9251,
+    "registros_testes": 500045,
+    "tamanho_csv_mib": 43.7369,
+    "tamanho_parquet_mib": 3.3914,
+    "reducao_armazenamento_pct": 92.25
+}

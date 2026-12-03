@@ -1,0 +1,9 @@
+,Base original,Base limpa,Vendas válidas
+Total de registros,541909,536641,524878
+Duplicatas completas,5268,0,0
+CustomerID ausente,135080,135037,132186
+Description ausente,1454,1454,0
+Datas ausentes ou inválidas,0,0,0
+Quantidade <= 0,10624,10587,0
+Preço <= 0,2517,2512,0
+Linhas de cancelamento,9288,9251,0
