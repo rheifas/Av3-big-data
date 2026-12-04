@@ -7,7 +7,7 @@
 
 - Danilo Cunha Von Beckerath
 - Rafael Mendes Sampaio Scherer
-- Rosival Leite dos Santos
+- Uziel Rosival Leite dos Santos
 
 ## Problema de negócio e objetivo
 
